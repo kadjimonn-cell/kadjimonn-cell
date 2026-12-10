@@ -1,6 +1,6 @@
 # Adjimon Kouatonou
 
-Cybersecurity Professional | AI/ML Researcher | U.S. Air Force Veteran | CISM | Founder and CEO, RealAICoach LLC
+Cybersecurity Professional | MBA | AI/ML Researcher | U.S. Air Force Veteran | CISM | Founder and CEO, RealAICoach LLC
 
 I hold multiple master's degrees, including an MBA in IT Management and an MS in Cybersecurity Studies from American Military University, and I am completing an MS in Computer Science (AI and Machine Learning) at Mercy University. My research covers machine learning for cybersecurity, natural language processing, and intrusion detection.
 
