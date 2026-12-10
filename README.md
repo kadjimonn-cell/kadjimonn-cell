@@ -16,4 +16,5 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 - Google Scholar: https://scholar.google.com/citations?user=yf0qPNsAAAAJ&hl=en
 - ORCID: https://orcid.org/0009-0005-5500-4919
 - ResearchGate: https://www.researchgate.net/profile/Adjimon-Kouatonou
+- [Medium](https://medium.com/@adjimonkouatonou)
 - Website: https://kadjimonn-cell.github.io/
