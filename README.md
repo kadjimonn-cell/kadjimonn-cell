@@ -1,15 +1,19 @@
 # Adjimon Kouatonou
 
-Cybersecurity Analyst | AI/ML Researcher | U.S. Air Force Veteran | CISM | Founder and CEO, RealAICoach LLC
+Cybersecurity Professional | AI/ML Researcher | U.S. Air Force Veteran | CISM | Founder and CEO, RealAICoach LLC
 
 I hold multiple master's degrees, including an MBA in IT Management and an MS in Cybersecurity Studies from American Military University, and I am completing an MS in Computer Science (AI and Machine Learning) at Mercy University. My research covers machine learning for cybersecurity, natural language processing, and intrusion detection.
 
 ## Research
-- [Machine Learning for Cybersecurity: Intrusion Detection with XGBoost on CIC-IDS2017](https://github.com/kadjimonn-cell/cic-ids2017-intrusion-detection) — F1 99.36%
-- [K-Nearest Neighbors, Shift Augmentation, and Titanic Survival Prediction](https://github.com/kadjimonn-cell/mnist-knn-titanic-classification) — 97.63% on MNIST after augmentation
-- [ROUGE and a Support Vector Machine for Spam Classification](https://github.com/kadjimonn-cell/rouge-svm-nlp) — 98.39% accuracy
+- [Zero Trust Architecture (ZTA) in Modern Enterprises](https://www.linkedin.com/pulse/zero-trust-architecture-zta-modern-enterprises-adjimon-kouatonou--wbsvc/) — Master's thesis, American Military University, 2025. [Archive](https://apus.libguides.com/ld.php?content_id=80248988)
+- [Machine Learning for Cybersecurity: Intrusion Detection with XGBoost on the CIC-IDS2017 Dataset](https://github.com/kadjimonn-cell/cic-ids2017-intrusion-detection) — F1 99.36%. [Article](https://www.linkedin.com/pulse/machine-learning-cybersecurity-intrusion-detection-adjimon-kouatonou--uhgkc/)
+- [K-Nearest Neighbors for Handwritten Digit Recognition, One-Pixel Shift Augmentation, and Titanic Survival Prediction](https://github.com/kadjimonn-cell/mnist-knn-titanic-classification) — 97.63% on MNIST after augmentation. [Article](https://www.linkedin.com/pulse/k-nearest-neighbors-handwritten-digit-recognition-shift-kouatonou--egrfc/)
+- [Measuring What Matters: ROUGE for Summarization Evaluation and a Support Vector Machine for Spam Classification](https://github.com/kadjimonn-cell/rouge-svm-nlp) — 98.39% accuracy. [Article](https://www.linkedin.com/pulse/measuring-what-matters-rouge-summarization-evaluation-kouatonou--rj0ye/)
+- [One Direction or Two? Designing and Inspecting LSTM Architectures for Token-Level Named Entity Recognition](https://github.com/kadjimonn-cell/ner-lstm-bidirectional-architecture) — [Article](https://www.linkedin.com/pulse/one-direction-two-designing-inspecting-lstm-named-adjimon-kouatonou--nybvc/)
 
 ## Find my work
 - LinkedIn: https://www.linkedin.com/in/adjimonkouatonou
 - Google Scholar: https://scholar.google.com/citations?user=yf0qPNsAAAAJ&hl=en
 - ORCID: https://orcid.org/0009-0005-5500-4919
+- ResearchGate: https://www.researchgate.net/profile/Adjimon-Kouatonou
+- Website: https://kadjimonn-cell.github.io/
