@@ -11,6 +11,7 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 - [K-Nearest Neighbors for Handwritten Digit Recognition, One-Pixel Shift Augmentation, and Titanic Survival Prediction](https://github.com/kadjimonn-cell/mnist-knn-titanic-classification) — 97.63% on MNIST after augmentation. [Article](https://www.linkedin.com/pulse/k-nearest-neighbors-handwritten-digit-recognition-shift-kouatonou--egrfc/)
 - [Measuring What Matters: ROUGE for Summarization Evaluation and a Support Vector Machine for Spam Classification](https://github.com/kadjimonn-cell/rouge-svm-nlp) — 98.39% accuracy. [Article](https://www.linkedin.com/pulse/measuring-what-matters-rouge-summarization-evaluation-kouatonou--rj9ye/)
 - [One Direction or Two? Designing and Inspecting LSTM Architectures for Token-Level Named Entity Recognition](https://github.com/kadjimonn-cell/ner-lstm-bidirectional-architecture) — [Article](https://www.linkedin.com/pulse/one-direction-two-designing-inspecting-lstm-named-adjimon-kouatonou--nybvc/)
+- 🇺🇸 [From $18 to Service](https://doi.org/10.5281/zenodo.25076289) — my story, my life, my legacy
 
 ## Find my work
 - LinkedIn: https://www.linkedin.com/in/adjimonkouatonou
