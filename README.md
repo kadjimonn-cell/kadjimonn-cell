@@ -14,9 +14,9 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 - 🇺🇸 [From $18 to Service](https://doi.org/10.5281/zenodo.25076289) — my story, my life, my legacy
 
 ## Find my work
-- LinkedIn: https://www.linkedin.com/in/adjimonkouatonou
 - Google Scholar: https://scholar.google.com/citations?user=yf0qPNsAAAAJ&hl=en
 - ORCID: https://orcid.org/0009-0005-5500-4919
 - ResearchGate: https://www.researchgate.net/profile/Adjimon-Kouatonou
 - [Medium](https://medium.com/@adjimonkouatonou)
 - Website: https://kadjimonn-cell.github.io/
+- LinkedIn: [Adjimon Kouatonou on LinkedIn](https://www.linkedin.com/in/adjimonkouatonou)
