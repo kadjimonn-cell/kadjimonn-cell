@@ -26,3 +26,4 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 - [Medium](https://medium.com/@adjimonkouatonou)
 - Website: https://kadjimonn-cell.github.io/
 - LinkedIn: [Adjimon Kouatonou on LinkedIn](https://www.linkedin.com/in/adjimonkouatonou)
+ Accuracy 99.986%, TN 36,436, FP 2, FN 3, TP 388, NN F1 39.80% as published; run variation disclosed in the repository README. Author: Adjimon Kouatonou, MBA, Mercy University. ORCID: https://orcid.org/0009-0005-5500-4919 [Colab](https://colab.research.google.com/drive/1a9VlUck6mYucYQbB33XxXPOBbxTMxMqy). 
