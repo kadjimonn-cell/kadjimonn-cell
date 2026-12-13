@@ -7,7 +7,7 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 ## Research
 
 - Paper No. 11: [The Ransomware Short List](https://doi.org/10.5281/zenodo.25148186)
-- Paper No. 10: [Find the Weak Door First](https://doi.org/10.5281/zenodo.25139799)
+- Paper No. 10: [Find the Weak Door First](https://doi.org/10.5281/zenodo.25140220)
 - Paper No. 09: [The Confident Wrong Answer](https://doi.org/10.5281/zenodo.25096766)
 - Paper No. 08: [From $18 to Service](https://doi.org/10.5281/zenodo.25076289): my story, my life, my legacy. [GitHub](https://github.com/kadjimonn-cell/from-18-to-service)
 - Paper No. 07: [The Digit That Lied: How an AI Can Be Fooled by Changes a Human Barely Sees, and What Defenders Can Do About It](https://doi.org/10.5281/zenodo.25068910)
