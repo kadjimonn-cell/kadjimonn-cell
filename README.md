@@ -6,6 +6,7 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 
 ## Research
 
+- Paper No. 13: [The Voice You Trust Can Lie](https://doi.org/10.5281/zenodo.25208974): AI voice cloning and synthetic identity. Clean audio accuracy 95.00%, catching 85/90 fake clips. Under combined scam call damage, logistic regression fell to 0/90 while Gaussian Naive Bayes caught 68/90, and a channel augmented defense raised logistic regression to 62/90. [GitHub](https://github.com/kadjimonn-cell/voice-you-trust-can-lie) | [Notebook](https://colab.research.google.com/drive/1LPLjNMhKg7Oz8Xlh1ZsSlwwfCJEep8of)
 - Paper No. 12: [The Clock Moved](https://doi.org/10.5281/zenodo.25172704): AI found weakness in our encryption. [GitHub](https://github.com/kadjimonn-cell/the-clock-moved-encryption). [Notebook](https://colab.research.google.com/drive/1CHEU51WXYhwCG2YUQUH-v0Qjf4rYxKA3?usp=sharing).
 - Paper No. 11: [The Ransomware Short List](https://doi.org/10.5281/zenodo.25148186)
 - Paper No. 10: [Find the Weak Door First](https://doi.org/10.5281/zenodo.25167454)
@@ -27,4 +28,4 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 - [Medium](https://medium.com/@adjimonkouatonou)
 - Website: https://kadjimonn-cell.github.io/
 - LinkedIn: [Adjimon Kouatonou on LinkedIn](https://www.linkedin.com/in/adjimonkouatonou)
-- Paper No. 13: [The Voice You Trust Can Lie](https://doi.org/10.5281/zenodo.25208974): AI voice cloning and synthetic identity. Clean audio accuracy 95.00%, catching 85/90 fake clips. Under combined scam call damage, logistic regression fell to 0/90 while Gaussian Naive Bayes caught 68/90, and a channel augmented defense raised logistic regression to 62/90. [GitHub](https://github.com/kadjimonn-cell/voice-you-trust-can-lie) | [Notebook](https://colab.research.google.com/drive/1LPLjNMhKg7Oz8Xlh1ZsSlwwfCJEep8of)
+
