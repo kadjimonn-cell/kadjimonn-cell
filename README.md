@@ -6,6 +6,7 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 
 ## Research
 
+- Paper No. 12: [The Clock Moved](https://doi.org/10.5281/zenodo.25172704): AI found weakness in our encryption. [GitHub](https://github.com/kadjimonn-cell/the-clock-moved-encryption). [Notebook](https://colab.research.google.com/drive/1CHEU51WXYhwCG2YUQUH-v0Qjf4rYxKA3?usp=sharing).
 - Paper No. 11: [The Ransomware Short List](https://doi.org/10.5281/zenodo.25148186)
 - Paper No. 10: [Find the Weak Door First](https://doi.org/10.5281/zenodo.25167454)
 - Paper No. 09: [The Confident Wrong Answer](https://doi.org/10.5281/zenodo.25096766)
@@ -16,7 +17,7 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 - Paper No. 04: [Zero Trust Architecture (ZTA) in Modern Enterprises](https://doi.org/10.5281/zenodo.25058798): Master's thesis, American Military University, February 2025. Author: Adjimon Kouatonou, MBA, Mercy University. ORCID: https://orcid.org/0009-0005-5500-4919. Advisor: Dr. Mistyjean Brown. Degree: Master of Science in Information Technology. This thesis has no Colab notebook. The public PDF is on Zenodo. [Article](https://www.linkedin.com/pulse/zero-trust-architecture-zta-modern-enterprises-adjimon-kouatonou--wbsvc/). [Newsletter](https://www.linkedin.com/pulse/zero-trust-architecture-zta-modern-enterprises-adjimon-kouatonou--vkedf/). [Medium](https://medium.com/@adjimonkouatonou/zero-trust-architecture-zta-in-modern-enterprises-dcf68047564e). [ResearchGate](https://www.researchgate.net/publication/419241381_Zero_Trust_Architecture_ZTA_in_Modern_Enterprises)
 - Paper No. 03: [Measuring What Matters: ROUGE for Summarization Evaluation and a Support Vector Machine for Spam Classification](https://github.com/kadjimonn-cell/rouge-svm-nlp): 98.39% accuracy. [DOI](https://doi.org/10.5281/zenodo.25167449). [Article](https://www.linkedin.com/pulse/measuring-what-matters-rouge-summarization-evaluation-kouatonou--rj9ye/)
 - Paper No. 02: [Machine Learning for Cybersecurity: Intrusion Detection with XGBoost on the CIC-IDS2017 Dataset](https://github.com/kadjimonn-cell/cic-ids2017-intrusion-detection): F1 99.36%. [DOI](https://doi.org/10.5281/zenodo.25167445). [Article](https://www.linkedin.com/pulse/machine-learning-cybersecurity-intrusion-detection-adjimon-kouatonou--uhgkc/)
-- Paper No. 01: [One Direction or Two? Designing and Inspecting LSTM Architectures for Token-Level Named Entity Recognition](https://github.com/kadjimonn-cell/ner-lstm-bidirectional-architecture). [DOI](https://doi.org/10.5281/zenodo.25167436). [Article](https://www.linkedin.com/pulse/one-direction-two-designing-inspecting-lstm-named-adjimon-kouatonou--nybvc/)
+- Paper No. 01: [One Direction or Two? Designing and Inspecting LSTM Architectures for Token-Level Named Entity Recognition](https://github.com/kadjimonn-cell/ner-lstm-bidirectional-architecture). [DOI](https://doi.org/10.5281/zenodo.25167436). [Article](https://www.linkedin.com/pulse/one-direction-two-designing-inspecting-lstm-architectures-token-level-named-adjimon-kouatonou--nybvc/)
 
 ## Find my work
 
@@ -26,4 +27,3 @@ I hold multiple master's degrees, including an MBA in IT Management and an MS in
 - [Medium](https://medium.com/@adjimonkouatonou)
 - Website: https://kadjimonn-cell.github.io/
 - LinkedIn: [Adjimon Kouatonou on LinkedIn](https://www.linkedin.com/in/adjimonkouatonou)
- Accuracy 99.986%, TN 36,436, FP 2, FN 3, TP 388, NN F1 39.80% as published; run variation disclosed in the repository README. Author: Adjimon Kouatonou, MBA, Mercy University. ORCID: https://orcid.org/0009-0005-5500-4919 [Colab](https://colab.research.google.com/drive/1a9VlUck6mYucYQbB33XxXPOBbxTMxMqy). 
